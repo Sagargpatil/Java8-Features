@@ -14,6 +14,10 @@ public class Account {
 	public static void main(String[] args) {
 
 		Employee employee = new Employee();
+		Employee emp1 = new Employee(1,"Sagar");
+		Employee emp2 = new Employee(1,"Sagar");
+		
+		System.out.println(emp1.equals(emp2));
 		
 		String s1="Sagar";
 		Map<Integer,Integer> num ;
@@ -99,9 +103,22 @@ class Test2 implements Runnable{
 }
 
 class Employee {
+	
+	int id;
+	String naaw;
+	
 
 	// Get One Employee Multiple Phone Numbers ----Starting
 
+	public Employee(int id, String naaw) {
+		super();
+		this.id = id;
+		this.naaw = naaw;
+	}
+
+	public Employee() {
+		
+	}
 	private static Map<String, List<String>> personPhoneMap = new HashMap();
 
 	public static void addPhoneNumber(String name, String number) {
